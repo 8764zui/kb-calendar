@@ -1,3 +1,11 @@
 secrets.json
 __pycache__/
 *.pyc
+
+# 调度器运行产物（不进仓库）
+logs/
+.scheduler_state.json
+last_run.json
+
+# 项目本地虚拟环境
+.venv/
